@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+  <rect width="560" height="280" rx="10" fill="#212123"/>
+  <path d="M0 40V10A10 10 0 0 1 10 0H550A10 10 0 0 1 560 10V40Z" fill="#1a1a1c"/>
+  <text x="280" y="25" text-anchor="middle" font-size="13" fill="#b7b7ba">dffy-dark</text>
+  <text x="36" y="74" text-anchor="end" fill="#7a7a7d">1</text>
+  <text x="56" y="74" xml:space="preserve"><tspan fill="#929296">// Greet says hi to everyone on the list.</tspan></text>
+  <text x="36" y="98" text-anchor="end" fill="#7a7a7d">2</text>
+  <text x="56" y="98" xml:space="preserve"><tspan fill="#f98e8f">func</tspan><tspan fill="#f6b669"> Greet</tspan><tspan fill="#b7b7ba">(</tspan><tspan fill="#eeeeef">names </tspan><tspan fill="#b7b7ba">[]</tspan><tspan fill="#f5de87">string</tspan><tspan fill="#b7b7ba">) </tspan><tspan fill="#f5de87">int</tspan><tspan fill="#b7b7ba"> {</tspan></text>
+  <text x="36" y="122" text-anchor="end" fill="#7a7a7d">3</text>
+  <text x="56" y="122" xml:space="preserve"><tspan fill="#f98e8f">    for</tspan><tspan fill="#eeeeef"> _</tspan><tspan fill="#b7b7ba">,</tspan><tspan fill="#eeeeef"> name </tspan><tspan fill="#b7b7ba">:=</tspan><tspan fill="#f98e8f"> range</tspan><tspan fill="#eeeeef"> names </tspan><tspan fill="#b7b7ba">{</tspan></text>
+  <text x="36" y="146" text-anchor="end" fill="#7a7a7d">4</text>
+  <text x="56" y="146" xml:space="preserve"><tspan fill="#eeeeef">        fmt</tspan><tspan fill="#b7b7ba">.</tspan><tspan fill="#f6b669">Printf</tspan><tspan fill="#b7b7ba">(</tspan><tspan fill="#82d9b4">"hi %s</tspan><tspan fill="#f98e8f">\n</tspan><tspan fill="#82d9b4">"</tspan><tspan fill="#b7b7ba">, </tspan><tspan fill="#eeeeef">name</tspan><tspan fill="#b7b7ba">)</tspan></text>
+  <text x="36" y="170" text-anchor="end" fill="#7a7a7d">5</text>
+  <text x="56" y="170" xml:space="preserve"><tspan fill="#b7b7ba">    }</tspan></text>
+  <text x="36" y="194" text-anchor="end" fill="#7a7a7d">6</text>
+  <text x="56" y="194" xml:space="preserve"><tspan fill="#f98e8f">    return</tspan><tspan fill="#eeeeef"> len</tspan><tspan fill="#b7b7ba">(</tspan><tspan fill="#eeeeef">names</tspan><tspan fill="#b7b7ba">) * </tspan><tspan fill="#efcc83">42</tspan></text>
+  <text x="36" y="218" text-anchor="end" fill="#7a7a7d">7</text>
+  <text x="56" y="218" xml:space="preserve"><tspan fill="#b7b7ba">}</tspan></text>
+  <circle cx="64" cy="252" r="8" fill="#f8a49d"/>
+  <circle cx="92" cy="252" r="8" fill="#83d494"/>
+  <circle cx="120" cy="252" r="8" fill="#f5de87"/>
+  <circle cx="148" cy="252" r="8" fill="#f6b669"/>
+  <circle cx="176" cy="252" r="8" fill="#f98e8f"/>
+  <circle cx="204" cy="252" r="8" fill="#93cecd"/>
+  <rect x=".5" y=".5" width="559" height="279" rx="9.5" fill="none" stroke="#808080" stroke-opacity=".4"/>
+</svg>

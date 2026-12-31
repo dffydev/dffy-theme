@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260">
+  <title>dffy-dusk: background, surface, selection, comment, muted, foreground, keyword, function, type, string, hint, blue, purple</title>
+  <clipPath id="edge"><rect width="1200" height="260" rx="12"/></clipPath>
+  <g clip-path="url(#edge)">
+    <rect x="0.00" width="92.81" height="260" fill="#22202a"/>
+    <rect x="92.31" width="92.81" height="260" fill="#2b2a35"/>
+    <rect x="184.62" width="92.81" height="260" fill="#3d3b49"/>
+    <rect x="276.92" width="92.81" height="260" fill="#9e9ab6"/>
+    <rect x="369.23" width="92.81" height="260" fill="#bab7cd"/>
+    <rect x="461.54" width="92.81" height="260" fill="#f0f0f6"/>
+    <rect x="553.85" width="92.81" height="260" fill="#f78dbe"/>
+    <rect x="646.15" width="92.81" height="260" fill="#ccb1fe"/>
+    <rect x="738.46" width="92.81" height="260" fill="#f2e898"/>
+    <rect x="830.77" width="92.81" height="260" fill="#83d494"/>
+    <rect x="923.08" width="92.81" height="260" fill="#93cecd"/>
+    <rect x="1015.38" width="92.81" height="260" fill="#94c1fa"/>
+    <rect x="1107.69" width="92.81" height="260" fill="#cbbce5"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="258" rx="11" fill="none" stroke="#808080" stroke-opacity=".4" stroke-width="2"/>
+</svg>
