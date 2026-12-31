@@ -3,8 +3,10 @@
 The colors of [dffy](https://github.com/dffydev/dffy), as a reference to build themes from. Four
 flavors, each dark and light.
 
-| ![dffy-dark](images/dffy-dark.svg) | ![dffy-light](images/dffy-light.svg) |
-|---|---|
+<p>
+  <img src="images/dffy-dark.svg" alt="dffy-dark" width="49%">
+  <img src="images/dffy-light.svg" alt="dffy-light" width="49%">
+</p>
 
 ## Color palette
 
@@ -64,37 +66,45 @@ The default flavor, ember. [PALETTE.md](PALETTE.md) has every color of all four.
 
 Coral, amber, gold and teal on a neutral dark gray or a neutral paper. The default.
 
-| Dark | Light |
-|------|-------|
-| ![dffy-dark](images/dffy-dark.svg) | ![dffy-light](images/dffy-light.svg) |
-| ![The colors of dffy-dark](images/dffy-dark-palette.svg) | ![The colors of dffy-light](images/dffy-light-palette.svg) |
+<p>
+  <img src="images/dffy-dark.svg" alt="dffy-dark" width="49%">
+  <img src="images/dffy-light.svg" alt="dffy-light" width="49%">
+  <img src="images/dffy-dark-palette.svg" alt="The colors of dffy-dark" width="49%">
+  <img src="images/dffy-light-palette.svg" alt="The colors of dffy-light" width="49%">
+</p>
 
 ### Dusk
 
 Pastels on a purple-tinted dark, or plum ink on a lavender white.
 
-| Dark | Light |
-|------|-------|
-| ![dffy-dusk](images/dffy-dusk.svg) | ![dffy-dusk-light](images/dffy-dusk-light.svg) |
-| ![The colors of dffy-dusk](images/dffy-dusk-palette.svg) | ![The colors of dffy-dusk-light](images/dffy-dusk-light-palette.svg) |
+<p>
+  <img src="images/dffy-dusk.svg" alt="dffy-dusk" width="49%">
+  <img src="images/dffy-dusk-light.svg" alt="dffy-dusk-light" width="49%">
+  <img src="images/dffy-dusk-palette.svg" alt="The colors of dffy-dusk" width="49%">
+  <img src="images/dffy-dusk-light-palette.svg" alt="The colors of dffy-dusk-light" width="49%">
+</p>
 
 ### Matte
 
 Dusk's pastels on a neutral near-black, or a neutral paper.
 
-| Dark | Light |
-|------|-------|
-| ![dffy-matte](images/dffy-matte.svg) | ![dffy-matte-light](images/dffy-matte-light.svg) |
-| ![The colors of dffy-matte](images/dffy-matte-palette.svg) | ![The colors of dffy-matte-light](images/dffy-matte-light-palette.svg) |
+<p>
+  <img src="images/dffy-matte.svg" alt="dffy-matte" width="49%">
+  <img src="images/dffy-matte-light.svg" alt="dffy-matte-light" width="49%">
+  <img src="images/dffy-matte-palette.svg" alt="The colors of dffy-matte" width="49%">
+  <img src="images/dffy-matte-light-palette.svg" alt="The colors of dffy-matte-light" width="49%">
+</p>
 
 ### Sunset
 
 Ember's coral, gold and teal with dusk's purple, on a cool dark or a faintly cool paper.
 
-| Dark | Light |
-|------|-------|
-| ![dffy-sunset](images/dffy-sunset.svg) | ![dffy-sunset-light](images/dffy-sunset-light.svg) |
-| ![The colors of dffy-sunset](images/dffy-sunset-palette.svg) | ![The colors of dffy-sunset-light](images/dffy-sunset-light-palette.svg) |
+<p>
+  <img src="images/dffy-sunset.svg" alt="dffy-sunset" width="49%">
+  <img src="images/dffy-sunset-light.svg" alt="dffy-sunset-light" width="49%">
+  <img src="images/dffy-sunset-palette.svg" alt="The colors of dffy-sunset" width="49%">
+  <img src="images/dffy-sunset-light-palette.svg" alt="The colors of dffy-sunset-light" width="49%">
+</p>
 
 ## Build a theme
 

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
   <title>dffy-dark: background, surface, selection, comment, muted, foreground, keyword, function, type, string, hint, blue, purple</title>
   <clipPath id="edge"><rect width="1200" height="260" rx="12"/></clipPath>
   <g clip-path="url(#edge)">

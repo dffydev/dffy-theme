@@ -55,7 +55,7 @@ const renderSwatch = (hex: string) =>
 function renderStrip(name: string, { colors }: Theme): string {
   const width = 1200 / STRIP.length;
   const bands = STRIP.map((role, i) => `    <rect x="${(i * width).toFixed(2)}" width="${(width + 0.5).toFixed(2)}" height="260" fill="${colors[role]}"/>`);
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
   <title>${name}: ${STRIP.join(", ")}</title>
   <clipPath id="edge"><rect width="1200" height="260" rx="12"/></clipPath>
   <g clip-path="url(#edge)">
@@ -85,7 +85,7 @@ function renderPreview(name: string, { colors, ansi }: Theme): string {
     return `  <text x="36" y="${y}" text-anchor="end" fill="${colors.gutter}">${i + 1}</text>\n  <text x="56" y="${y}" xml:space="preserve">${code}</text>`;
   });
   const dots = ansi.slice(1, 7).map((color, i) => `  <circle cx="${64 + i * 28}" cy="252" r="8" fill="${color}"/>`);
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 560 280" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
   <rect width="560" height="280" rx="10" fill="${colors.background}"/>
   <path d="M0 40V10A10 10 0 0 1 10 0H550A10 10 0 0 1 560 10V40Z" fill="${colors.sunken}"/>
   <text x="280" y="25" text-anchor="middle" font-size="13" fill="${colors.muted}">${name}</text>
